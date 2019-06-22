@@ -18,4 +18,4 @@ HTTP Bindings are not supported by the SOAP Router of the APIKit for SOAP so we 
 
 ## Exposing RESTful API
 
-To implement the HTTP Bindings, we defined a RAML API to following RESTful pattern.
+To implement the HTTP Bindings, we defined a RAML API following RESTful patterns.
