@@ -1,7 +1,7 @@
 # Exposing SOAP Web Service
-APIKit for SOAP has been introduced by Mule 4 as Mule has removed the old CXF available in Mule 3.x to expose the WSDL and implement the SOAP Bindings using Mule Flows.
+APIKit for SOAP has been introduced by Mule 4 as Mule has removed the old CXF available in Mule 3.x to expose the WSDL and implement the SOAP operations using Mule Flows.
 
-We can implement only one SOAP or HTTP Service Binding / Port from the WSDL at a time, using one instance of APIKit Config for SOAP, to implement multiple SOAP Binding / Port we need to implement Service router to identify different bindings on the same HTTP Listener and route to the respective SOAP Router, here in the WSDL we have 2 SOAP bindings one for SOAP version 1.1 and another one for SOAP version 1.2.
+We can implement only one SOAP Service Binding / Port from the WSDL at a time, using one instance of SOAP APIKit Router, to implement multiple SOAP Binding / Port we need to implement Service router to identify different bindings on the same HTTP Listener and route to the respective SOAP Router, here in the WSDL we have 2 SOAP bindings one for SOAP version 1.1 and another one for SOAP version 1.2.
 
 Below criteria is used to identify the SOAP requests:
 
