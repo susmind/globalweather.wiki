@@ -16,6 +16,6 @@ HTTP Bindings are not supported by the SOAP Router of the APIKit for SOAP so we 
 
 [http://localhost:8080/GlobalWeather?wsdl](http://localhost:8080/GlobalWeather?wsdl)
 
-## Exposing RESTful API
+# Exposing REST API
 
 To implement the HTTP Bindings, we defined a RAML API following RESTful patterns.
