@@ -1,3 +1,7 @@
+# Environment Specification
+Mule Runtime supported is minimum 4.1.4
+Anypoint Studio version used is 7.3.1
+
 # Exposing SOAP Web Service
 APIKit for SOAP has been introduced by Mule 4 as Mule has removed the old CXF available in Mule 3.x to expose the WSDL and implement the SOAP operations using Mule Flows.
 
