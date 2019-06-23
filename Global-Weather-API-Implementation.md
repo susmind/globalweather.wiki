@@ -19,3 +19,20 @@ HTTP Bindings are not supported by the SOAP Router of the APIKit for SOAP so we 
 # Exposing REST API
 
 To implement the HTTP Bindings, we defined a RAML API following RESTful patterns.
+
+The API Toolkit for RAML is used to implement below resource:
+
+## GET:
+## /GetCitiesByCountry
+Takes query parameters CountryName and returns XML mock response
+## /GetWeather
+Takes query parameters CountryName and CityName and returns XML mock response
+
+## POST:
+### /GetCitiesByCountry
+Takes form parameters CountryName in HTTP Body and returns XML mock response
+### /GetWeather
+Takes form parameters CountryName and CityName in HTTP Body and returns XML mock response
+
+### API Console in available in the below URL:
+[http://localhost:8080/console/](http://localhost:8080/console/)
