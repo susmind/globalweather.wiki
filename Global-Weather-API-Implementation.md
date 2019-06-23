@@ -16,6 +16,9 @@ HTTP Bindings are not supported by the SOAP Router of the APIKit for SOAP so we 
 
 [http://localhost:8080/GlobalWeather?wsdl](http://localhost:8080/GlobalWeather?wsdl)
 
+## Try It
+Use SOAP UI to hit the Endpoint for respective operations to get mock responses.
+
 # Exposing REST API
 
 To implement the HTTP Bindings, we defined a RAML API following RESTful patterns.
@@ -38,3 +41,6 @@ Takes form parameters CountryName and CityName in HTTP Body and returns XML mock
 [http://localhost:8080/console/](http://localhost:8080/console/)
 
 ![RAML API Console](https://user-images.githubusercontent.com/30960628/59975777-359a1400-95ff-11e9-9ebe-5b7f94741adf.png)
+
+## Try It
+Use Postman or API Console 'Try It' option to call the respection operations to get mock responses.
