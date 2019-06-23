@@ -36,3 +36,5 @@ Takes form parameters CountryName and CityName in HTTP Body and returns XML mock
 
 ### API Console in available in the below URL:
 [http://localhost:8080/console/](http://localhost:8080/console/)
+
+![RAML API Console](https://user-images.githubusercontent.com/30960628/59975777-359a1400-95ff-11e9-9ebe-5b7f94741adf.png)
